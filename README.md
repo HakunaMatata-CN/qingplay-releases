@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://qingplay-updates.zhupeiliang.chatgpt.site/brand.png" alt="轻播" width="76" height="76">
+  <img src="./launcher.png" alt="轻播" width="76" height="76">
 </p>
 
 <h1 align="center">轻播 · Android 版</h1>
@@ -30,7 +30,7 @@
 | --- | --- |
 | `.apk` | Android 安装包。文件名中的数字是版本代码，例如 `8.apk` 对应 v1.1.6。 |
 | `stable-v1.json` | 应用自动读取的[更新清单](https://github.com/HakunaMatata-CN/qingplay-releases/releases/latest/download/stable-v1.json)，无需手动下载。 |
-| `Source code` | GitHub 自动生成的仓库快照，仅含公开说明文件，无法用于安装应用。 |
+| `Source code` | GitHub 自动生成的仓库快照，仅含公开说明和图标，无法用于安装应用。 |
 
 <details>
 <summary>核对安装包</summary>
